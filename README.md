@@ -1,16 +1,31 @@
-## Hi there 👋
+## Hi, I’m Ayomikun Dorcas 👋
 
-<!--
-**ayomikun39/ayomikun39** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Klaviyo Email & SMS Marketing Specialist for Shopify Brands
 
-Here are some ideas to get you started:
+I help ecommerce brands increase revenue using Klaviyo email automation, flows, and campaigns.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I Do
+- Klaviyo email flows & automation
+- Email & SMS campaign setup
+- Shopify–Klaviyo integration
+- Email audits & optimization
+- Email template design
+
+### Tools & Platforms
+- Klaviyo
+- Brevo
+- Mailerlite
+- Zoho
+- Clay com
+- Shopify
+- Figma / Canva
+- HubSpot
+
+### Case Highlights
+- Increased email revenue for ecommerce brands
+- Built high-converting welcome & abandoned cart flows
+- Improved deliverability and engagement rates
+
+### Work With Me
+- Upwork: (https://www.upwork.com/freelancers/~012dd1161546ecad94)
+- Email: ayomikunoluwatoyosi@outlook.com
